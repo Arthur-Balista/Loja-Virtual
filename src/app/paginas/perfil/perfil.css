@@ -1,0 +1,30 @@
+.perfil-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 50px;
+}
+
+.perfil-card {
+
+    width: 500px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.perfil-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.perfil-card p {
+    margin: 12px 0;
+}

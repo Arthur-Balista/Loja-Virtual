@@ -1,0 +1,28 @@
+.container {
+    padding: 40px;
+}
+
+.produto {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.imagem img {
+    width: 350px;
+    height: 350px;
+    object-fit: contain;
+}
+
+.info {
+    flex: 1;
+}
+
+.info h1 {
+    margin-bottom: 20px;
+}
+
+.info h2 {
+    color: green;
+    margin-bottom: 20px;
+}

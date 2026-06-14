@@ -1,0 +1,37 @@
+<div class="perfil-container" *ngIf="usuario">
+
+    <div class="perfil-card">
+
+        <h2>Meu Perfil</h2>
+
+        <hr>
+
+        <p>
+            <strong>Nome:</strong>
+            {{ usuario.name.firstname }}
+            {{ usuario.name.lastname }}
+        </p>
+
+        <p>
+            <strong>Usuário:</strong>
+            {{ usuario.username }}
+        </p>
+
+        <p>
+            <strong>E-mail:</strong>
+            {{ usuario.email }}
+        </p>
+
+        <p>
+            <strong>Telefone:</strong>
+            {{ usuario.phone }}
+        </p>
+
+        <p>
+            <strong>Cidade:</strong>
+            {{ usuario.address.city }}
+        </p>
+
+    </div>
+
+</div>

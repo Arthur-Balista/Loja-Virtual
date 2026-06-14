@@ -1,0 +1,39 @@
+<div class="container" *ngIf="produto">
+
+    <div class="produto">
+
+        <div class="imagem">
+            <img [src]="produto.image">
+        </div>
+
+        <div class="info">
+
+            <h1>{{ produto.title }}</h1>
+
+            <h2>R$ {{ produto.price }}</h2>
+
+            <p>
+                {{ produto.description }}
+            </p>
+
+            <p>
+                <strong>Categoria:</strong>
+                {{ produto.category }}
+            </p>
+
+            <p>
+                <strong>Avaliação:</strong>
+                {{ produto.rating.rate }}
+                ⭐
+            </p>
+
+            <p>
+                <strong>Avaliações:</strong>
+                {{ produto.rating.count }}
+            </p>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,26 @@
+<div class="container">
+
+    <h1>Produtos</h1>
+
+    <div class="grid">
+
+        <div class="card" *ngFor="let produto of produtos">
+
+            <img [src]="produto.image">
+
+            <h3>{{ produto.title }}</h3>
+
+            <p class="preco">
+                R$ {{ produto.price }}
+            </p>
+
+            <button [routerLink]="['/produto', produto.id]">
+                Ver Produto
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
